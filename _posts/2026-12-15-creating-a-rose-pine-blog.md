@@ -35,8 +35,13 @@ ignore this part of the post.
 <table style="min-width: 360px; overflow: scroll;">
     <tbody>
         <tr>
-            <td style="padding: 10px; color: var(--text); font-size: 12px; border-top: 1px solid var(--text); border-left: 1px solid var(--text); word-break: break-word;">about</td>
-            <td style="padding: 10px; color: var(--text); font-size: 12px; border-top: 1px solid var(--text); border-left: 1px solid var(--text); word-break: break-word;">technology</td>
+            <td style="padding: 10px; color: white; font-size: 12px; border-top: 1px solid whitesmoke; border-left: 1px solid whitesmoke; word-break: break-word;">about</td>
+        </tr>
+        <tr>
+            <td style="padding: 10px; color: white; font-size: 12px; border-top: 1px solid whitesmoke; border-left: 1px solid whitesmoke; word-break: break-word;">technology</td>
+        </tr>
+        <tr>
+            <td style="padding: 10px; color: white; font-size: 12px; border-top: 1px solid whitesmoke; border-left: 1px solid whitesmoke; word-break: break-word;">project</td>
         </tr>
     </tbody>
 </table>
