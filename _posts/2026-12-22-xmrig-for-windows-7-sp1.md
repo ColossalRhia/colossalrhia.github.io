@@ -9,7 +9,7 @@ categories: project technology
 
 ## This post doubles as a guide to building the binaries required to use this modified build.
 
-Please note, the binaries found at [github/colossalrhia/xmrig](https://github.com/ColossalRhia/xmrig) come with absolutely no quality assurance, insurance, guarantee or warranty of any kind. They are served "as-is", and your use of them is entirely at your own risk. Furthermore, these binaries have been **built**, but never *run*. If you encounter errors, it is entirely up to you to diagnose them, yourself.
+Please note, the source files found at [github/colossalrhia/xmrig](https://github.com/ColossalRhia/xmrig) come with absolutely no quality assurance, insurance, guarantee or warranty of any kind. They are served "as-is", and your use of them is entirely at your own risk. Furthermore, these source files have been **built**, but never *run*. If you encounter errors, it is entirely up to you to diagnose them, yourself.
 
 ## Building
 
